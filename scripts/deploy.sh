@@ -32,7 +32,8 @@ gcloud functions deploy adobe-transform \
     --timeout=3600 \
     --max-instances=3355 \
     --min-instances=0 \
-    --concurrency=1
+    --concurrency=1 \
+    --service-account adobe-transform-prod-ak@mixpanel-gtm-training.iam.gserviceaccount.com
 
 echo "✅ Deployment completed successfully!"
 echo "📊 Function URL: https://adobe-transform-lmozz6xkha-uc.a.run.app"
